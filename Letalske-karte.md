@@ -9,5 +9,15 @@
 ### Zakaj kupiti karto pri nas 
 
 
+### Vač o nas
+Naslov:  Taborska ulica 10, 2000 Maribor, Slovenija
+
+E-mail: letalskekarte@letalske.si  
+                               
+Telefonska številka:  +386 (0)1 8569 3256
+
+Fax:   +386 (0)1 8569 3267
+
+
 
 ### Linki
