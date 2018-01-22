@@ -7,7 +7,7 @@
 
 ### Destinacije ter ponudbe
 
-Izbira je med TOP najbolj popularnimi destinacijami po celem svetu. Destinacije so tako luksuzno kot cenovno primerne. Vse destinacije so lepe in atrtaktivne. Hoteli so med 3 in 5 zvezdicami z vsemi možnimi ponudbami.
+Izbira je med TOP najbolj popularnimi destinacijami po celotnem svetu. Destinacije so tako luksuzno kot cenovno primerne. Vse destinacije so lepe in atrtaktivne. Hoteli so med 3 in 5 zvezdicami z vsemi možnimi ponudbami.
 
 ### Več o nas
 
