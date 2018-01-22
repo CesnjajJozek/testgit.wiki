@@ -2,17 +2,12 @@
 
 ### Kaj so Letalske karte.si
 
-[Letalske karte.si](https://gomockingbird.com/projects/542c40r/4gXVnC) je spletna stran, ki omogoča kupcem kupovanje letalskih kart kar preko spletne strani oz. interneta. Nakup letalske karte je enostaven, varen ter bolj napreden način.
+[Letalske karte.si](https://gomockingbird.com/projects/542c40r/4gXVnC) je spletna stran, ki omogoča kupcem kupovanje letalskih kart kar preko spletne strani oz. interneta. Nakup letalske karte je enostaven, varen ter bolj napreden način. Vi samo morate vedeti kam in kdaj želite potovati.
 
 
+### Destinacije ter ponudbe
 
-### Destinacije
-
-Izbira je med TOP najbolj popularnimi destinacijami po celem svetu. Destinacije so tako luksuzno kot cenovno primerne. 
-
-### Ponudbe hotelov
-
-
+Izbira je med TOP najbolj popularnimi destinacijami po celem svetu. Destinacije so tako luksuzno kot cenovno primerne. Vse destinacije so lepe in atrtaktivne. Hoteli so med 3 in 5 zvezdicami z vsemi možnimi ponudbami.
 
 ### Več o nas
 
@@ -33,3 +28,5 @@ Izbira je med TOP najbolj popularnimi destinacijami po celem svetu. Destinacije 
 
 
 ### Linki
+
+[Obiščite spletno stran](https://gomockingbird.com/projects/542c40r/4gXVnC)
